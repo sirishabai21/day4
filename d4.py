@@ -28,7 +28,7 @@ age = int(input())
 greet(name,age)
 
 #named arguements
-name=arg1, age=arg2
+# assume name=arg1, age=arg2
 def greet(arg1,arg2):
     print("Hello",arg1,"Iam",arg2,"Years Old")
 name = input()
@@ -71,3 +71,4 @@ if is_prime(num):
     print("is prime")
 else:
     print("not prime")  #is prime
+
